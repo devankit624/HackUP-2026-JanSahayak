@@ -1,0 +1,6 @@
+{
+  "name": "JanSahayak AI",
+  "description": "A clear bilingual guide to 24 essential Indian government schemes and 49 citizen, internship & job portals including PM Internship, NATS, AICTE, UMANG, myScheme, DigiLocker, and Sarkari Result.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
